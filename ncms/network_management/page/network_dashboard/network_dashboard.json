@@ -1,0 +1,24 @@
+{
+ "content": null,
+ "creation": "2025-08-02 09:33:03.370520",
+ "docstatus": 0,
+ "doctype": "Page",
+ "icon": "fa fa-wifi",
+ "idx": 0,
+ "modified": "2025-08-02 09:33:03.370520",
+ "modified_by": "Administrator",
+ "module": "Network Management",
+ "name": "network-dashboard",
+ "owner": "Administrator",
+ "page_name": "network-dashboard",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "network-dashboard"
+}

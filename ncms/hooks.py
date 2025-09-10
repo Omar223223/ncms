@@ -5,6 +5,7 @@ app_description = "Network Card Management System"
 app_email = "omar@example.com"
 app_license = "mit"
 
+
 # Apps
 # ------------------
 

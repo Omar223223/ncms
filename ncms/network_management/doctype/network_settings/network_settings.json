@@ -1,0 +1,126 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-07-21 13:13:33.741935",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "network",
+  "validtity_days",
+  "package_type",
+  "data_limit",
+  "notes",
+  "column_break_njwu",
+  "allow_excel_upload",
+  "auto_disable_after_expiry",
+  "allow_manual_recharge",
+  "base_price",
+  "support_email"
+ ],
+ "fields": [
+  {
+   "fieldname": "column_break_njwu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "description": "\u0627\u0644\u0633\u0645\u0627\u062d \u0644\u0644\u0645\u0633\u062a\u062e\u062f\u0645 \u0628\u0631\u0641\u0639 \u0645\u0644\u0641\u0627\u062a Excel ",
+   "fieldname": "allow_excel_upload",
+   "fieldtype": "Check",
+   "in_filter": 1,
+   "label": "Allow Excel Upload"
+  },
+  {
+   "default": "0",
+   "description": " \u062a\u0639\u0637\u064a\u0644 \u0643\u0631\u0648\u062a \u0627\u0644\u0625\u0646\u062a\u0631\u0646\u062a \u062a\u0644\u0642\u0627\u0626\u064a\u064b\u0627 \u0628\u0639\u062f \u0627\u0646\u062a\u0647\u0627\u0621 \u0635\u0644\u0627\u062d\u064a\u062a\u0647\u0627.",
+   "fieldname": "auto_disable_after_expiry",
+   "fieldtype": "Check",
+   "in_filter": 1,
+   "label": "Auto Disable After Expiry"
+  },
+  {
+   "default": "0",
+   "description": "\u0625\u0630\u0627 \u062a\u0645 \u0627\u0644\u062a\u0641\u0639\u064a\u0644\u060c \u064a\u064f\u0633\u0645\u062d \u0628\u0625\u0639\u0627\u062f\u0629 \u0634\u062d\u0646 \u0627\u0644\u0643\u0631\u0648\u062a \u064a\u062f\u0648\u064a\u064b\u0627 \u0645\u0646 \u0642\u0628\u0644 \u0627\u0644\u0645\u0633\u062a\u062e\u062f\u0645",
+   "fieldname": "allow_manual_recharge",
+   "fieldtype": "Check",
+   "label": "Allow Manual Recharge"
+  },
+  {
+   "description": "\u0628\u0631\u064a\u062f \u0627\u0644\u062f\u0639\u0645 \u0627\u0644\u0641\u0646\u064a \u0627\u0644\u062e\u0627\u0635 \u0628\u0647\u0630\u0647 \u0627\u0644\u0634\u0628\u0643\u0629",
+   "fieldname": "support_email",
+   "fieldtype": "Data",
+   "label": "Support Email",
+   "options": "Email"
+  },
+  {
+   "description": "\u0645\u0644\u0627\u062d\u0638\u0627\u062a \u0645\u062e\u0635\u0635\u0629 \u064a\u0645\u0643\u0646 \u0644\u0644\u0645\u0633\u062a\u062e\u062f\u0645 \u0627\u0636\u0627\u0641\u062a\u0647\u0627 ",
+   "fieldname": "notes",
+   "fieldtype": "Text",
+   "label": "Notes"
+  },
+  {
+   "description": "\u0627\u0633\u0645 \u0627\u0644\u0634\u0628\u0643\u0629",
+   "fieldname": "network",
+   "fieldtype": "Link",
+   "label": "Network",
+   "options": "Network",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "description": "\u0635\u0644\u0627\u062d\u064a\u0629 \u0627\u0644\u0643\u0631\u062a (\u0628\u0627\u0644\u0623\u064a\u0627\u0645)",
+   "fieldname": "validtity_days",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Validtity Days",
+   "reqd": 1
+  },
+  {
+   "description": "\u0646\u0648\u0639 \u0627\u0644\u0628\u0627\u0642\u0629 (\u064a\u0648\u0645\u064a\u060c \u0623\u0633\u0628\u0648\u0639\u064a\u060c \u0634\u0647\u0631\u064a)",
+   "fieldname": "package_type",
+   "fieldtype": "Select",
+   "label": "Package Type",
+   "options": "Daily\nWeekly\nMonthly\nUnlimited",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "description": "\u062d\u062f \u0627\u0644\u0627\u0633\u062a\u062e\u062f\u0627\u0645 (GB)",
+   "fieldname": "data_limit",
+   "fieldtype": "Link",
+   "label": "Data Limit (GB)",
+   "options": "Card Category"
+  },
+  {
+   "description": "\u0627\u0644\u0633\u0639\u0631 \u0627\u0644\u0623\u0633\u0627\u0633\u064a.",
+   "fieldname": "base_price",
+   "fieldtype": "Currency",
+   "label": "Base Price"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-09-04 21:14:29.596380",
+ "modified_by": "Administrator",
+ "module": "Network Management",
+ "name": "Network Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

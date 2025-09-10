@@ -1,0 +1,92 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:category_name",
+ "creation": "2025-07-20 09:58:35.324476",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_vmjp",
+  "category_name",
+  "category_type",
+  "description",
+  "is_active"
+ ],
+ "fields": [
+  {
+   "description": "\u0627\u0633\u0645 \u0627\u0644\u0641\u0626\u0629 \u0644\u062a\u0635\u0646\u064a\u0641 \u0643\u0631\u0648\u062a \u0627\u0644\u0625\u0646\u062a\u0631\u0646\u062a",
+   "fieldname": "category_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Category Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "default": "0",
+   "description": "\u0647\u0644 \u0627\u0644\u0641\u0626\u0629 \u0645\u0641\u0639\u0644\u0629 \u0648\u062c\u0627\u0647\u0632\u0629 \u0644\u0644\u0627\u0633\u062a\u062e\u062f\u0627\u0645\u061f",
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Is Active"
+  },
+  {
+   "description": "\u0634\u0631\u062d \u0623\u0648 \u062a\u0641\u0627\u0635\u064a\u0644 \u0639\u0646 \u0641\u0626\u0629 \u0627\u0644\u0643\u0631\u0648\u062a",
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "description": "\u0644\u062a\u0635\u0646\u064a\u0641 \u0623\u0646\u0648\u0627\u0639 \u0627\u0644\u0643\u0631\u0648\u062a (\u0645\u062b\u0644\u0627\u064b: \u0628\u0627\u0642\u0629 \u0634\u0647\u0631\u064a\u0629\u060c \u0623\u0633\u0628\u0648\u0639\u064a\u0629):",
+   "fieldname": "section_break_vmjp",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "category_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Category Type",
+   "options": "\u064a\u0648\u0645\u064a\u0629\n\u0627\u0633\u0628\u0648\u0639\u064a\u0629\n\u0634\u0647\u0631\u064a\u0629",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-06 11:59:53.837010",
+ "modified_by": "Administrator",
+ "module": "Card Management",
+ "name": "Card Category",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Network Manger",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "quick_entry": 1,
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

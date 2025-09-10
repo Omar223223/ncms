@@ -1,0 +1,196 @@
+{
+ "actions": [],
+ "autoname": "naming_series:.#####",
+ "creation": "2025-07-20 10:02:28.463740",
+ "description": "\u062a\u0648\u0644\u064a\u062f \u0623\u0633\u0645\u0627\u0621 \u0643\u0631\u0648\u062a \u0645\u062a\u0633\u0644\u0633\u0644\u0629",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_duqx",
+  "column_break_egex",
+  "card_code",
+  "card_password",
+  "category",
+  "network",
+  "column_break_fsaa",
+  "price",
+  "status",
+  "assigned_to",
+  "is_used",
+  "section_break_agje",
+  "issue_date",
+  "expiry_date",
+  "validity_days",
+  "network_settings",
+  "amended_from",
+  "naming_series"
+ ],
+ "fields": [
+  {
+   "description": "\u0631\u0645\u0632 \u0627\u0644\u0643\u0631\u062a \u0623\u0648 \u0627\u0644\u0631\u0642\u0645 \u0627\u0644\u062a\u0639\u0631\u064a\u0641\u064a \u0627\u0644\u062e\u0627\u0635 \u0628\u0627\u0644\u0643\u0631\u062a",
+   "fieldname": "card_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Card Code",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "description": "\u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0627\u0644\u062e\u0627\u0635\u0629 \u0628\u0627\u0644\u0643\u0631\u062a",
+   "fieldname": "card_password",
+   "fieldtype": "Password",
+   "label": "Card Password",
+   "reqd": 1
+  },
+  {
+   "description": "\u0631\u0628\u0637 \u0627\u0644\u0643\u0631\u062a \u0628\u0641\u0626\u0629 \u0645\u0639\u064a\u0646\u0629 \u0645\u0646 \u0641\u0626\u0627\u062a \u0627\u0644\u0643\u0631\u0648\u062a",
+   "fieldname": "category",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Category",
+   "options": "Card Category",
+   "reqd": 1
+  },
+  {
+   "description": "\u0627\u062e\u062a\u064a\u0627\u0631 \u0627\u0644\u0634\u0628\u0643\u0629 \u0627\u0644\u062a\u064a \u064a\u0646\u062a\u0645\u064a \u0644\u0647\u0627 \u0627\u0644\u0643\u0631\u062a",
+   "fieldname": "network",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Network",
+   "options": "Network",
+   "reqd": 1
+  },
+  {
+   "description": " \u0627\u0644\u062d\u0627\u0644\u0629 \u0627\u0644\u062d\u0627\u0644\u064a\u0629 \u0644\u0644\u0643\u0631\u062a",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Available\nUsed\nExpired\nDisabled"
+  },
+  {
+   "description": "\u062a\u0627\u0631\u064a\u062e \u0627\u0646\u062a\u0647\u0627\u0621 \u0627\u0644\u0643\u0631\u062a ",
+   "fieldname": "expiry_date",
+   "fieldtype": "Datetime",
+   "label": "Expiry Date"
+  },
+  {
+   "fieldname": "column_break_fsaa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "\u062a\u0627\u0631\u064a\u062e \u0625\u0635\u062f\u0627\u0631 \u0627\u0644\u0643\u0631\u062a",
+   "fieldname": "issue_date",
+   "fieldtype": "Datetime",
+   "label": "Issue Date"
+  },
+  {
+   "description": "\u0627\u0644\u0645\u0633\u062a\u062e\u062f\u0645 \u0627\u0644\u0645\u0633\u0624\u0648\u0644 \u0639\u0646 \u0645\u062a\u0627\u0628\u0639\u0629 \u0627\u0644\u0643\u0631\u062a",
+   "fieldname": "assigned_to",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Assigned To",
+   "options": "User"
+  },
+  {
+   "fieldname": "section_break_agje",
+   "fieldtype": "Section Break"
+  },
+  {
+   "description": "\u0645\u062f\u0629 \u0635\u0644\u0627\u062d\u064a\u0629 \u0627\u0644\u0643\u0631\u062a \u0628\u0627\u0644\u0623\u064a\u0627\u0645",
+   "fieldname": "validity_days",
+   "fieldtype": "Int",
+   "label": "Validity Days"
+  },
+  {
+   "description": "\u0633\u0639\u0631 \u0643\u0631\u062a \u0627\u0644\u0625\u0646\u062a\u0631\u0646\u062a",
+   "fieldname": "price",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Price",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "description": "\u0647\u0644 \u062a\u0645 \u0627\u0633\u062a\u062e\u062f\u0627\u0645 \u0627\u0644\u0643\u0631\u062a \u0623\u0645 \u0644\u0627\u061f",
+   "fieldname": "is_used",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Is Used"
+  },
+  {
+   "description": "\u064a\u0645\u062b\u0644 \u0627\u0644\u0643\u0631\u062a \u0646\u0641\u0633\u0647:",
+   "fieldname": "section_break_duqx",
+   "fieldtype": "Section Break"
+  },
+  {
+   "description": "\u0627\u0639\u062f\u0627\u062f\u0627\u062a \u0627\u0644\u0634\u0628\u0643\u0629 ",
+   "fieldname": "network_settings",
+   "fieldtype": "Link",
+   "label": "Network Settings",
+   "options": "Network Settings"
+  },
+  {
+   "fieldname": "column_break_egex",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Internet Card",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Prefix",
+   "options": "CARD-\nTEST-\nDEMO-"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-09-07 11:24:42.681522",
+ "modified_by": "Administrator",
+ "module": "Card Management",
+ "name": "Internet Card",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Network Manger",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "quick_entry": 1,
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "track_seen": 1
+}

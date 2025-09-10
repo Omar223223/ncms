@@ -1,1 +1,5 @@
 Ncms
+Network Management
+Card Management
+Transcation
+Payment Configuration
